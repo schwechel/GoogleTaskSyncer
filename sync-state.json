@@ -26858,7 +26858,7 @@
     "dm1OUUtYYTRScDMxbDFDYQ-WTBVVjN0Z09Xbm90LUdZNQ": {
       "accountAId": "dm1OUUtYYTRScDMxbDFDYQ",
       "accountBId": "WTBVVjN0Z09Xbm90LUdZNQ",
-      "lastSyncedUpdate": "2026-12-16T05:36:45.519Z"
+      "lastSyncedUpdate": "2026-12-17T22:43:45.977Z"
     },
     "T21wUEhuQlZxSjVQdVhvSw-RWlDYnJxYi1hY01TWThsWg": {
       "accountAId": "T21wUEhuQlZxSjVQdVhvSw",
@@ -26918,7 +26918,7 @@
     "UEctX01yR2djV2dXT1NJVw-VTVTUm9MUHhSME9HNy1ZNQ": {
       "accountAId": "UEctX01yR2djV2dXT1NJVw",
       "accountBId": "VTVTUm9MUHhSME9HNy1ZNQ",
-      "lastSyncedUpdate": "2026-12-17T18:00:45.736Z"
+      "lastSyncedUpdate": "2026-12-17T21:32:19.718Z"
     },
     "WEFzYVFFLUJyOEVPYnAwOA-Q0pWdVdoQjFwYzZWMVdpeg": {
       "accountAId": "WEFzYVFFLUJyOEVPYnAwOA",
@@ -26958,7 +26958,7 @@
     "MlcyVWhXck1CSkt5U2tBVg-SUIwd1VUcDRtTW1zX2MtbA": {
       "accountAId": "MlcyVWhXck1CSkt5U2tBVg",
       "accountBId": "SUIwd1VUcDRtTW1zX2MtbA",
-      "lastSyncedUpdate": "2026-12-17T17:41:31.748Z"
+      "lastSyncedUpdate": "2026-12-17T23:49:25.184Z"
     },
     "UlpMTjFaUEFFc3h1R2d6dA-WkJWMTg0UUFZaVFGWnNMOA": {
       "accountAId": "UlpMTjFaUEFFc3h1R2d6dA",
@@ -26983,23 +26983,28 @@
     "RFZOYlI0dWpDX1AzTGc4Mg-dXB2TV9ieTI5d2htQVBuVw": {
       "accountAId": "RFZOYlI0dWpDX1AzTGc4Mg",
       "accountBId": "dXB2TV9ieTI5d2htQVBuVw",
-      "lastSyncedUpdate": "2026-12-17T19:44:39.545Z"
+      "lastSyncedUpdate": "2026-12-17T21:32:26.653Z"
     },
     "bUVRUG5VVnBLR0dnZEw2ZA-MlNVX1lCRWxjWlExT2dGZA": {
       "accountAId": "bUVRUG5VVnBLR0dnZEw2ZA",
       "accountBId": "MlNVX1lCRWxjWlExT2dGZA",
-      "lastSyncedUpdate": "2026-12-17T19:36:07.080Z"
+      "lastSyncedUpdate": "2026-12-17T21:32:27.188Z"
     },
     "RllwTndtR1piSmdhLU5ReA-ZHVRWHdKR0MyR2FJVGNGMQ": {
       "accountAId": "RllwTndtR1piSmdhLU5ReA",
       "accountBId": "ZHVRWHdKR0MyR2FJVGNGMQ",
-      "lastSyncedUpdate": "2026-12-17T18:51:23.012Z"
+      "lastSyncedUpdate": "2026-12-17T21:32:27.710Z"
     },
     "ZEpDVEFpRmN4dEFyeU81Qw-ZEdiakFKRVpUVzFzWHdsbw": {
       "accountAId": "ZEpDVEFpRmN4dEFyeU81Qw",
       "accountBId": "ZEdiakFKRVpUVzFzWHdsbw",
-      "lastSyncedUpdate": "2026-12-17T18:01:10.421Z"
+      "lastSyncedUpdate": "2026-12-17T21:32:28.946Z"
+    },
+    "RnRhTFNZWjd2VUI0ZGVrXw-VjJOZ09CSkFjZDJyRW5wMg": {
+      "accountAId": "RnRhTFNZWjd2VUI0ZGVrXw",
+      "accountBId": "VjJOZ09CSkFjZDJyRW5wMg",
+      "lastSyncedUpdate": "2026-12-17T23:48:04.464Z"
     }
   },
-  "lastSyncTime": "2026-12-17T21:32:35.193Z"
+  "lastSyncTime": "2026-12-18T00:59:58.950Z"
 }
