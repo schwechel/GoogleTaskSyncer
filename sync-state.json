@@ -26833,7 +26833,7 @@
     "a3lFQXlNRExCcFRsbjExTA-UmdvX1BqUndGWHNwUEJNbw": {
       "accountAId": "a3lFQXlNRExCcFRsbjExTA",
       "accountBId": "UmdvX1BqUndGWHNwUEJNbw",
-      "lastSyncedUpdate": "2026-12-16T05:36:43.973Z"
+      "lastSyncedUpdate": "2026-12-20T14:43:09.500Z"
     },
     "dnBxRVFQeWRBbjM0Z1NwMQ-QnpQRHdrQ1drMHRSMUZYMA": {
       "accountAId": "dnBxRVFQeWRBbjM0Z1NwMQ",
@@ -27008,7 +27008,7 @@
     "WXByS1JvRmNiT2RRaVNmWg-aThqUnhDcmM3bGJGeXl2eQ": {
       "accountAId": "WXByS1JvRmNiT2RRaVNmWg",
       "accountBId": "aThqUnhDcmM3bGJGeXl2eQ",
-      "lastSyncedUpdate": "2026-12-19T16:34:57.980Z"
+      "lastSyncedUpdate": "2026-12-20T13:12:43.081Z"
     },
     "Z1Q2bVlpcHdwR3p3X1BjYw-ZHlxWU91QkIyUjBMMUVNMw": {
       "accountAId": "Z1Q2bVlpcHdwR3p3X1BjYw",
@@ -27038,13 +27038,18 @@
     "ZFBha0xWcjB5RGhTc2NQZg-a1R6NmJIeGR6ckNla0ZWNg": {
       "accountAId": "ZFBha0xWcjB5RGhTc2NQZg",
       "accountBId": "a1R6NmJIeGR6ckNla0ZWNg",
-      "lastSyncedUpdate": "2026-12-20T06:00:02.704Z"
+      "lastSyncedUpdate": "2026-12-20T07:10:04.208Z"
     },
     "ZGZvNzFaQk1JZzNJMWRqLQ-clQ5UmJaOWgwN3ZsUFZ6QQ": {
       "accountAId": "ZGZvNzFaQk1JZzNJMWRqLQ",
       "accountBId": "clQ5UmJaOWgwN3ZsUFZ6QQ",
-      "lastSyncedUpdate": "2026-12-20T06:00:02.704Z"
+      "lastSyncedUpdate": "2026-12-20T15:26:59.677Z"
+    },
+    "YnFqd29uQXhLdXVQR1dLMA-RzFlTnRqdlR3Mnl0ckc4cA": {
+      "accountAId": "YnFqd29uQXhLdXVQR1dLMA",
+      "accountBId": "RzFlTnRqdlR3Mnl0ckc4cA",
+      "lastSyncedUpdate": "2026-12-20T13:12:32.059Z"
     }
   },
-  "lastSyncTime": "2026-12-20T07:10:10.852Z"
+  "lastSyncTime": "2026-12-20T16:53:29.912Z"
 }
