@@ -26568,7 +26568,7 @@
     "d0lKZVZvYXRVaFFKLVlEbg-RU8zTm9YUHQ1ajQ4Z09uVw": {
       "accountAId": "d0lKZVZvYXRVaFFKLVlEbg",
       "accountBId": "RU8zTm9YUHQ1ajQ4Z09uVw",
-      "lastSyncedUpdate": "2026-12-24T10:58:51.807Z"
+      "lastSyncedUpdate": "2026-12-25T03:07:00.632Z"
     },
     "VjJNSDZ6enlBaUowU1lUVA-OFRCdG05b3JzNWg4V2VWLQ": {
       "accountAId": "VjJNSDZ6enlBaUowU1lUVA",
@@ -27123,8 +27123,13 @@
     "dlBybG1YcE41YmpYRHNZaA-ZWNJMmlzUHRESFdGYnRnbQ": {
       "accountAId": "dlBybG1YcE41YmpYRHNZaA",
       "accountBId": "ZWNJMmlzUHRESFdGYnRnbQ",
-      "lastSyncedUpdate": "2026-12-25T01:26:54.584Z"
+      "lastSyncedUpdate": "2026-12-25T03:02:43.586Z"
+    },
+    "b1NKN1FpMFV3TWZUM0toSg-SndsT2hCUDBrRExsc0JVZQ": {
+      "accountAId": "b1NKN1FpMFV3TWZUM0toSg",
+      "accountBId": "SndsT2hCUDBrRExsc0JVZQ",
+      "lastSyncedUpdate": "2026-12-25T04:31:40.400Z"
     }
   },
-  "lastSyncTime": "2026-12-25T03:02:50.047Z"
+  "lastSyncTime": "2026-12-25T10:20:37.120Z"
 }
